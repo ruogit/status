@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 160,
-    "timeDay": 133,
-    "timeWeek": 187,
-    "timeMonth": 160,
-    "timeYear": 160,
+    "time": 158,
+    "timeDay": 127,
+    "timeWeek": 178,
+    "timeMonth": 158,
+    "timeYear": 158,
     "dailyMinutesDown": {}
   },
   {
@@ -22,19 +22,20 @@
     "url": "https://api.github.com",
     "icon": "https://icons.duckduckgo.com/ip3/api.github.com.ico",
     "slug": "git-hub-api",
-    "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.79%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.90%",
-    "time": 64,
-    "timeDay": 40,
-    "timeWeek": 72,
-    "timeMonth": 64,
-    "timeYear": 64,
+    "status": "up",
+    "uptime": "96.57%",
+    "uptimeDay": "51.09%",
+    "uptimeWeek": "92.80%",
+    "uptimeMonth": "96.57%",
+    "uptimeYear": "96.57%",
+    "time": 63,
+    "timeDay": 36,
+    "timeWeek": 69,
+    "timeMonth": 63,
+    "timeYear": 63,
     "dailyMinutesDown": {
-      "2026-11-28": 21
+      "2026-11-28": 21,
+      "2026-12-03": 704
     }
   },
   {
@@ -48,11 +49,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 112,
-    "timeDay": 153,
-    "timeWeek": 117,
-    "timeMonth": 112,
-    "timeYear": 112,
+    "time": 113,
+    "timeDay": 128,
+    "timeWeek": 119,
+    "timeMonth": 113,
+    "timeYear": 113,
     "dailyMinutesDown": {}
   }
 ]
